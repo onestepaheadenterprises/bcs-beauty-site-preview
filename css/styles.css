@@ -239,3 +239,7 @@ p { margin: 0 0 var(--s2); }
   .product-card .btn { margin: 0 .75rem .75rem; }
   .topbar .container > span:first-child { font-size: .75rem; }
 }
+
+/* Disabled forms (preview build) */
+fieldset[disabled] input, fieldset[disabled] select, fieldset[disabled] textarea { background: #F2F2F2; cursor: not-allowed; }
+fieldset[disabled] .btn { opacity: .45; cursor: not-allowed; }
