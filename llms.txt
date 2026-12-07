@@ -1,0 +1,19 @@
+# BCS Beauty Distributors
+
+> Locally owned professional beauty distributor in Hilliard, Ohio. Supplies licensed salons, stylists, barbers and estheticians across Ohio with professional hair color, developers, shampoos, conditioners, treatments, bleach, tools and skin care, plus hands-on education. Phone: (614) 633-0110.
+
+Key facts:
+- Business: BCS Beauty Distributors, Hilliard, Ohio, USA. Founded 2012. Serves salons throughout Ohio.
+- Customers: licensed beauty professionals. Wholesale prices are shown after login to an approved account.
+- Brands: Advanced Coloration, SH-RD, Chihtsai, La-Brasiliana, Fashion Fusion, Product Club, Jungle Fever, Abril et Nature, BCS Beauty.
+- Education: hair coloring techniques, scalp analysis and treatment, digital and cold perms, product knowledge, brand training, in-salon sessions.
+- Address: 4440 Reynolds Dr, Suite 108, Hilliard, OH 43026 (walk-in shop and online order pickup). Hours: Mon–Fri 9 AM–5 PM, Sat 9 AM–12 PM.
+- Contact: (614) 633-0110, https://bcsbeautydistributors.com/contact.html
+
+## Main pages
+- [Shop](https://bcsbeautydistributors.com/shop.html): professional products by category, brand and hair concern
+- [Brands](https://bcsbeautydistributors.com/brands.html): brands distributed in Ohio
+- [For salons](https://bcsbeautydistributors.com/wholesale.html): how to open a wholesale account
+- [Education](https://bcsbeautydistributors.com/education.html): classes and training
+- [FAQ](https://bcsbeautydistributors.com/faq.html): ordering, delivery, returns, product questions
+- [About](https://bcsbeautydistributors.com/about.html) and [Contact](https://bcsbeautydistributors.com/contact.html)
