@@ -1,5 +1,6 @@
 # Preview repo
 
-The BCS Beauty Distributors preview was taken down on 2026-12-11 at the owner's request. Its source stays in the private repo onestepaheadenterprises/bcs-beauty-distributors-site, and the last published version is commit c3c395c.
+Both previews (BCS Beauty Distributors and Bella Capelli Salone) were taken down on 2026-12-11 at the owner's request.
 
-The temporary Bella Capelli Salone preview remains in bella-capelli/.
+- BCS source: private repo onestepaheadenterprises/bcs-beauty-distributors-site (last preview: commit c3c395c here)
+- Bella Capelli source: private repo onestepaheadenterprises/bella-capelli-salone-site (last preview: commit 274ce44 here)
